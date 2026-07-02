@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>G20 / G7 Publication Analysis</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+
+      <div class="header-copy">
+        <p class="eyebrow">G20 / G7 Documents Database</p>
+        <h1>Publication Analysis Dashboard</h1>
+        <p class="subtitle">
+          Structured analysis of official G20 and G7 documents by type, institutional category, and time period (1975–2026).
+        </p>
+      </div>
+
+      <div class="header-meta">
+        <span>Official documents dataset</span>
+        <span>1975–2026</span>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="page">
+
+    <section class="method-note">
+      <strong>Methodological note.</strong>
+      Dataset of 2,128 official G7/G20 documents, cleaned and structured for institutional and temporal analysis.
+      Topic and regime layers are derived from document titles only, with entity filtering applied to exclude
+      proper nouns (summit host cities, named officials) from concept signals.
+    </section>
+
+    <section class="kpi-grid" aria-label="Summary indicators">
+
+      <article class="kpi-card">
+        <span class="kpi-label">Total documents</span>
+        <strong id="kpiTotal">—</strong>
+      </article>
+
+      <article class="kpi-card">
+        <span class="kpi-label">G20 documents</span>
+        <strong id="kpiG20">—</strong>
+      </article>
+
+      <article class="kpi-card">
+        <span class="kpi-label">G7 documents</span>
+        <strong id="kpiG7">—</strong>
+      </article>
+
+      <article class="kpi-card">
+        <span class="kpi-label">Other category</span>
+        <strong id="kpiOther">—</strong>
+      </article>
+
+      <article class="kpi-card">
+        <span class="kpi-label">Year range</span>
+        <strong id="kpiYears">—</strong>
+      </article>
+
+    </section>
+
+    <section class="panel filters-panel" aria-label="Filters">
+
+      <div class="panel-heading">
+        <h2>Filters</h2>
+        <button id="resetFilters" class="secondary-button" type="button">Reset</button>
+      </div>
+
+      <div class="filters-grid">
+
+        <label for="typeFilter">
+          Document type
+          <select id="typeFilter">
+            <option value="">All types</option>
+          </select>
+        </label>
+
+        <label for="orgFilter">
+          Organization
+          <select id="orgFilter">
+            <option value="">All</option>
+            <option value="G20">G20</option>
+            <option value="G7">G7</option>
+          </select>
+        </label>
+
+        <label for="yearFilter">
+          Year
+          <select id="yearFilter">
+            <option value="">All years</option>
+          </select>
+        </label>
+
+        <label for="subtypeFilter">
+          Other subtype
+          <select id="subtypeFilter">
+            <option value="">All</option>
+            <option value="institutional">Institutional</option>
+            <option value="technical">Technical</option>
+            <option value="procedural">Procedural</option>
+            <option value="unspecified">Unspecified</option>
+          </select>
+        </label>
+
+        <label for="sortFilter">
+          Sort
+          <select id="sortFilter">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="title_az">Title A–Z</option>
+            <option value="title_za">Title Z–A</option>
+          </select>
+        </label>
+
+        <label for="searchInput" class="search-label">
+          Search
+          <input id="searchInput" type="search" placeholder="Search document title..." />
+        </label>
+
+      </div>
+
+    </section>
+
+    <section class="charts-grid" aria-label="Document charts">
+
+      <article class="panel chart-card chart-card-wide">
+        <div class="panel-heading">
+          <h2>Documents by year</h2>
+        </div>
+        <div class="chart-frame chart-frame-wide">
+          <canvas id="yearChart"></canvas>
+        </div>
+      </article>
+
+      <article class="panel chart-card chart-card-small">
+        <div class="panel-heading">
+          <h2>Documents by type</h2>
+        </div>
+        <div class="chart-frame chart-frame-small">
+          <canvas id="typeChart"></canvas>
+        </div>
+      </article>
+
+      <article class="panel chart-card chart-card-small">
+        <div class="panel-heading">
+          <h2>G7 vs G20 distribution</h2>
+        </div>
+        <div class="chart-frame chart-frame-small">
+          <canvas id="orgChart"></canvas>
+        </div>
+      </article>
+
+      <article class="panel chart-card chart-card-small">
+        <div class="panel-heading">
+          <h2>Other category breakdown</h2>
+        </div>
+        <div class="chart-frame chart-frame-small">
+          <canvas id="otherChart"></canvas>
+        </div>
+      </article>
+
+      <article class="panel chart-card chart-card-wide terms-card">
+        <div class="panel-heading heading-with-control">
+          <div>
+            <h2>Top recurring terms in titles</h2>
+            <p class="panel-subtitle">Entity-filtered term frequency. Independent of the master Year filter above.</p>
+          </div>
+
+          <select id="termsYearSelect" class="compact-select">
+            <option value="">All years</option>
+          </select>
+        </div>
+
+        <div class="chart-frame chart-frame-wide terms-chart-frame">
+          <canvas id="termsChart"></canvas>
+        </div>
+
+        <div class="term-detail" id="termDetail">
+          <div class="term-detail-header">
+            <span class="term-detail-kicker">Read titles</span>
+            <strong id="termDetailTitle">Select a term</strong>
+            <p id="termDetailMeta">Click a bar above to inspect up to 10 matching document titles.</p>
+          </div>
+
+          <div class="term-detail-list" id="termDetailList"></div>
+        </div>
+      </article>
+
+      <article class="panel chart-card chart-card-wide">
+        <div class="panel-heading heading-with-control">
+          <div>
+            <h2>Concept regime density</h2>
+            <p class="panel-subtitle">Share of documents per year mentioning each concept signal. Independent year range.</p>
+          </div>
+
+          <div class="year-range-control">
+            <label>From
+              <select id="conceptYearFrom" class="compact-select"><option value="">—</option></select>
+            </label>
+            <label>To
+              <select id="conceptYearTo" class="compact-select"><option value="">—</option></select>
+            </label>
+          </div>
+        </div>
+        <div class="chart-frame chart-frame-wide">
+          <canvas id="conceptChart"></canvas>
+        </div>
+      </article>
+
+      <article class="panel chart-card chart-card-wide">
+        <div class="panel-heading heading-with-control">
+          <div>
+            <h2>Dominant regime over time</h2>
+            <p class="panel-subtitle">Leading concept signal per year. Marked points indicate a regime shift. Independent year range.</p>
+          </div>
+
+          <div class="year-range-control">
+            <label>From
+              <select id="regimeYearFrom" class="compact-select"><option value="">—</option></select>
+            </label>
+            <label>To
+              <select id="regimeYearTo" class="compact-select"><option value="">—</option></select>
+            </label>
+          </div>
+        </div>
+        <div class="chart-frame chart-frame-wide">
+          <canvas id="regimeChart"></canvas>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="panel results-panel" aria-label="Document results">
+
+      <div class="panel-heading results-heading">
+        <div>
+          <h2>Documents</h2>
+          <p id="resultCount">—</p>
+        </div>
+      </div>
+
+      <div id="resultsList" class="results-list"></div>
+
+      <div class="pagination-row">
+        <button id="loadMore" class="primary-button" type="button">Load more</button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>G7 / G20 publication analysis system. For research use.</p>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
