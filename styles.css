@@ -1,0 +1,554 @@
+/* ============================================================
+   G20 / G7 PUBLICATION ANALYSIS — styles.css
+   ============================================================
+   Editorial / institutional aesthetic (FT, OWID, Economist style):
+   hairline rules, restrained navy palette, serif display type,
+   monospace for data labels and KPI values.
+
+   La causa del desborde de las gráficas era que los <canvas> no
+   tenían un contenedor con altura explícita. Chart.js con
+   responsive:true + maintainAspectRatio:false necesita ese ancla.
+   Las reglas .chart-frame de aquí abajo son justamente eso.
+   ============================================================ */
+
+:root {
+  --navy: #163b73;
+  --navy-light: #2f6da8;
+  --slate: #5d82ad;
+  --ink: #1c2630;
+  --ink-soft: #4a5568;
+  --paper: #fbf9f5;
+  --panel: #ffffff;
+  --rule: #e3e7ee;
+  --rule-soft: #edf0f5;
+  --gold: #c9912f;
+
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-body: "Source Serif 4", Georgia, serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", Menlo, monospace;
+
+  --radius: 4px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* ------------------------------------------------------------
+   HEADER
+   ------------------------------------------------------------ */
+
+.site-header {
+  border-bottom: 1px solid var(--rule);
+  background: var(--panel);
+}
+
+.header-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 40px 28px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy-light);
+  margin: 0 0 10px;
+}
+
+.header-copy h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 34px;
+  margin: 0 0 10px;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin: 0;
+  max-width: 560px;
+}
+
+.header-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+  text-align: right;
+}
+
+/* ------------------------------------------------------------
+   PAGE / LAYOUT
+   ------------------------------------------------------------ */
+
+.page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.method-note {
+  font-size: 14px;
+  color: var(--ink-soft);
+  border-left: 3px solid var(--gold);
+  padding: 12px 16px;
+  background: var(--panel);
+  border-radius: var(--radius);
+}
+
+.method-note strong {
+  color: var(--ink);
+}
+
+/* ------------------------------------------------------------
+   KPI GRID
+   ------------------------------------------------------------ */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.kpi-card {
+  background: var(--panel);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.kpi-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.kpi-card strong {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+/* ------------------------------------------------------------
+   PANELS (shared shell for filters / charts / results)
+   ------------------------------------------------------------ */
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.panel-heading h2 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--ink);
+}
+
+.panel-subtitle {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  margin: 4px 0 0;
+}
+
+.results-heading p {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin: 4px 0 0;
+}
+
+/* Section-level year controls (independent from the master Year filter) */
+
+.heading-with-control {
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.compact-select {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--navy);
+  padding: 6px 8px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.compact-select:focus {
+  outline: 2px solid var(--navy-light);
+  outline-offset: 1px;
+}
+
+.year-range-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.year-range-control label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ink-soft);
+}
+
+/* ------------------------------------------------------------
+   FILTERS
+   ------------------------------------------------------------ */
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+.filters-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.search-label {
+  grid-column: span 1;
+}
+
+select,
+input[type="search"] {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  padding: 9px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+select:focus,
+input[type="search"]:focus {
+  outline: 2px solid var(--navy-light);
+  outline-offset: 1px;
+}
+
+.secondary-button,
+.primary-button {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: var(--radius);
+  cursor: pointer;
+  border: 1px solid var(--navy);
+}
+
+.secondary-button {
+  background: transparent;
+  color: var(--navy);
+  padding: 7px 14px;
+}
+
+.secondary-button:hover {
+  background: var(--rule-soft);
+}
+
+.primary-button {
+  background: var(--navy);
+  color: #fff;
+  padding: 10px 18px;
+  display: inline-flex;
+}
+
+.primary-button:hover {
+  background: var(--navy-light);
+}
+
+/* ------------------------------------------------------------
+   CHARTS GRID — el fix principal del desborde vive aquí
+   ------------------------------------------------------------ */
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.chart-card-wide {
+  grid-column: span 2;
+}
+
+.chart-card-small {
+  grid-column: span 1;
+}
+
+/* Contenedor con altura FIJA: esto es lo que faltaba.
+   Chart.js con maintainAspectRatio:false llena exactamente este
+   espacio en vez de crecer sin límite. */
+.chart-frame {
+  position: relative;
+  width: 100%;
+}
+
+.chart-frame-wide {
+  height: 320px;
+}
+
+.chart-frame-small {
+  height: 260px;
+}
+
+.chart-frame canvas {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.terms-chart-frame {
+  height: 360px;
+}
+
+/* ------------------------------------------------------------
+   TERM DETAIL PANEL (drilldown bajo el chart de top terms)
+   ------------------------------------------------------------ */
+
+.term-detail {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--rule);
+}
+
+.term-detail-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+  margin-bottom: 10px;
+}
+
+.term-detail-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+}
+
+.term-detail-header strong {
+  font-family: var(--font-display);
+  font-size: 16px;
+  color: var(--navy);
+}
+
+#termDetailMeta {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  margin: 0;
+  width: 100%;
+}
+
+.term-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.term-title-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 8px 10px;
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.term-title-index {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--navy-light);
+  min-width: 18px;
+}
+
+.term-title-item strong {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+}
+
+.term-title-item p {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  margin: 4px 0 0;
+}
+
+.term-detail-empty {
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+/* ------------------------------------------------------------
+   RESULTS LIST
+   ------------------------------------------------------------ */
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.doc-item {
+  background: var(--panel);
+  padding: 12px 14px;
+}
+
+.doc-item strong {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.doc-item .meta {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.empty-state {
+  padding: 28px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--ink-soft);
+  background: var(--panel);
+}
+
+.pagination-row {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ------------------------------------------------------------
+   FOOTER
+   ------------------------------------------------------------ */
+
+.site-footer {
+  border-top: 1px solid var(--rule);
+  padding: 20px 28px 40px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-soft);
+}
+
+/* ------------------------------------------------------------
+   RESPONSIVE
+   ------------------------------------------------------------ */
+
+@media (max-width: 920px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search-label {
+    grid-column: span 2;
+  }
+
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-card-wide,
+  .chart-card-small {
+    grid-column: span 1;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-meta {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+@media (max-width: 560px) {
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-label {
+    grid-column: span 1;
+  }
+}

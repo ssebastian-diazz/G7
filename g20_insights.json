@@ -1,0 +1,3561 @@
+{
+  "global": {
+    "totalDocs": 2128,
+    "topTerms": [
+      {
+        "term": "and",
+        "count": 752
+      },
+      {
+        "term": "the",
+        "count": 696
+      },
+      {
+        "term": "ministers",
+        "count": 569
+      },
+      {
+        "term": "statement",
+        "count": 525
+      },
+      {
+        "term": "g20",
+        "count": 499
+      },
+      {
+        "term": "for",
+        "count": 306
+      },
+      {
+        "term": "meeting",
+        "count": 275
+      },
+      {
+        "term": "declaration",
+        "count": 255
+      },
+      {
+        "term": "finance",
+        "count": 233
+      },
+      {
+        "term": "annex",
+        "count": 222
+      },
+      {
+        "term": "communiqu",
+        "count": 218
+      },
+      {
+        "term": "report",
+        "count": 161
+      },
+      {
+        "term": "action",
+        "count": 150
+      },
+      {
+        "term": "central",
+        "count": 144
+      },
+      {
+        "term": "chair",
+        "count": 144
+      },
+      {
+        "term": "bank",
+        "count": 141
+      },
+      {
+        "term": "foreign",
+        "count": 138
+      },
+      {
+        "term": "governors",
+        "count": 137
+      },
+      {
+        "term": "leaders",
+        "count": 133
+      },
+      {
+        "term": "summary",
+        "count": 128
+      },
+      {
+        "term": "ministerial",
+        "count": 120
+      },
+      {
+        "term": "plan",
+        "count": 110
+      },
+      {
+        "term": "development",
+        "count": 106
+      },
+      {
+        "term": "press",
+        "count": 97
+      },
+      {
+        "term": "global",
+        "count": 97
+      },
+      {
+        "term": "summit",
+        "count": 96
+      },
+      {
+        "term": "joint",
+        "count": 93
+      },
+      {
+        "term": "energy",
+        "count": 85
+      },
+      {
+        "term": "digital",
+        "count": 75
+      },
+      {
+        "term": "security",
+        "count": 70
+      },
+      {
+        "term": "principles",
+        "count": 66
+      },
+      {
+        "term": "group",
+        "count": 65
+      },
+      {
+        "term": "conference",
+        "count": 61
+      },
+      {
+        "term": "sustainable",
+        "count": 61
+      },
+      {
+        "term": "presidency",
+        "count": 59
+      },
+      {
+        "term": "trade",
+        "count": 59
+      },
+      {
+        "term": "financial",
+        "count": 54
+      },
+      {
+        "term": "ukraine",
+        "count": 54
+      },
+      {
+        "term": "international",
+        "count": 53
+      },
+      {
+        "term": "africa",
+        "count": 52
+      }
+    ]
+  },
+  "yearly": {
+    "1975": {
+      "count": 1,
+      "topTerms": [
+        {
+          "term": "declaration",
+          "count": 1
+        },
+        {
+          "term": "rambouillet",
+          "count": 1
+        }
+      ]
+    },
+    "1976": {
+      "count": 3,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 3
+        },
+        {
+          "term": "conference",
+          "count": 3
+        },
+        {
+          "term": "joint",
+          "count": 1
+        },
+        {
+          "term": "declaration",
+          "count": 1
+        },
+        {
+          "term": "international",
+          "count": 1
+        },
+        {
+          "term": "news",
+          "count": 1
+        },
+        {
+          "term": "henry",
+          "count": 1
+        },
+        {
+          "term": "kissinger",
+          "count": 1
+        },
+        {
+          "term": "president",
+          "count": 1
+        },
+        {
+          "term": "gerald",
+          "count": 1
+        },
+        {
+          "term": "ford",
+          "count": 1
+        },
+        {
+          "term": "remarks",
+          "count": 1
+        },
+        {
+          "term": "conclusions",
+          "count": 1
+        }
+      ]
+    },
+    "1977": {
+      "count": 2,
+      "topTerms": [
+        {
+          "term": "declaration",
+          "count": 2
+        },
+        {
+          "term": "downing",
+          "count": 2
+        },
+        {
+          "term": "street",
+          "count": 2
+        },
+        {
+          "term": "summit",
+          "count": 2
+        },
+        {
+          "term": "conference",
+          "count": 1
+        },
+        {
+          "term": "appendix",
+          "count": 1
+        }
+      ]
+    },
+    "1978": {
+      "count": 2,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 1
+        },
+        {
+          "term": "air",
+          "count": 1
+        },
+        {
+          "term": "hijacking",
+          "count": 1
+        },
+        {
+          "term": "bonn",
+          "count": 1
+        },
+        {
+          "term": "summit",
+          "count": 1
+        },
+        {
+          "term": "declaration",
+          "count": 1
+        }
+      ]
+    },
+    "1979": {
+      "count": 4,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 2
+        },
+        {
+          "term": "the",
+          "count": 2
+        },
+        {
+          "term": "prime",
+          "count": 1
+        },
+        {
+          "term": "minister",
+          "count": 1
+        },
+        {
+          "term": "ohira",
+          "count": 1
+        },
+        {
+          "term": "concluding",
+          "count": 1
+        },
+        {
+          "term": "joint",
+          "count": 1
+        },
+        {
+          "term": "news",
+          "count": 1
+        },
+        {
+          "term": "conference",
+          "count": 1
+        },
+        {
+          "term": "press",
+          "count": 1
+        },
+        {
+          "term": "release",
+          "count": 1
+        },
+        {
+          "term": "airhijacking",
+          "count": 1
+        },
+        {
+          "term": "declaration",
+          "count": 1
+        },
+        {
+          "term": "special",
+          "count": 1
+        },
+        {
+          "term": "summit",
+          "count": 1
+        }
+      ]
+    },
+    "1980": {
+      "count": 6,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 4
+        },
+        {
+          "term": "summit",
+          "count": 1
+        },
+        {
+          "term": "declaration",
+          "count": 1
+        },
+        {
+          "term": "prime",
+          "count": 1
+        },
+        {
+          "term": "minister",
+          "count": 1
+        },
+        {
+          "term": "cossiga",
+          "count": 1
+        },
+        {
+          "term": "concluding",
+          "count": 1
+        },
+        {
+          "term": "refugees",
+          "count": 1
+        },
+        {
+          "term": "the",
+          "count": 1
+        },
+        {
+          "term": "taking",
+          "count": 1
+        },
+        {
+          "term": "diplomatic",
+          "count": 1
+        },
+        {
+          "term": "hostages",
+          "count": 1
+        },
+        {
+          "term": "hijacking",
+          "count": 1
+        },
+        {
+          "term": "political",
+          "count": 1
+        },
+        {
+          "term": "topics",
+          "count": 1
+        }
+      ]
+    },
+    "1981": {
+      "count": 4,
+      "topTerms": [
+        {
+          "term": "ottawa",
+          "count": 2
+        },
+        {
+          "term": "summit",
+          "count": 2
+        },
+        {
+          "term": "statement",
+          "count": 2
+        },
+        {
+          "term": "terrorism",
+          "count": 1
+        },
+        {
+          "term": "chairman",
+          "count": 1
+        },
+        {
+          "term": "summary",
+          "count": 1
+        },
+        {
+          "term": "political",
+          "count": 1
+        },
+        {
+          "term": "issues",
+          "count": 1
+        },
+        {
+          "term": "declaration",
+          "count": 1
+        },
+        {
+          "term": "the",
+          "count": 1
+        },
+        {
+          "term": "prime",
+          "count": 1
+        },
+        {
+          "term": "minister",
+          "count": 1
+        },
+        {
+          "term": "trudeau",
+          "count": 1
+        },
+        {
+          "term": "concluding",
+          "count": 1
+        }
+      ]
+    },
+    "1982": {
+      "count": 6,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 9
+        },
+        {
+          "term": "and",
+          "count": 3
+        },
+        {
+          "term": "mitterrand",
+          "count": 3
+        },
+        {
+          "term": "summit",
+          "count": 3
+        },
+        {
+          "term": "president",
+          "count": 2
+        },
+        {
+          "term": "statement",
+          "count": 2
+        },
+        {
+          "term": "press",
+          "count": 2
+        },
+        {
+          "term": "conclusion",
+          "count": 2
+        },
+        {
+          "term": "industrialized",
+          "count": 2
+        },
+        {
+          "term": "countries",
+          "count": 2
+        },
+        {
+          "term": "declaration",
+          "count": 1
+        },
+        {
+          "term": "seven",
+          "count": 1
+        },
+        {
+          "term": "heads",
+          "count": 1
+        },
+        {
+          "term": "state",
+          "count": 1
+        },
+        {
+          "term": "government",
+          "count": 1
+        }
+      ]
+    },
+    "1983": {
+      "count": 3,
+      "topTerms": [
+        {
+          "term": "williamsburg",
+          "count": 2
+        },
+        {
+          "term": "interview",
+          "count": 1
+        },
+        {
+          "term": "with",
+          "count": 1
+        },
+        {
+          "term": "president",
+          "count": 1
+        },
+        {
+          "term": "reagan",
+          "count": 1
+        },
+        {
+          "term": "declaration",
+          "count": 1
+        },
+        {
+          "term": "economic",
+          "count": 1
+        },
+        {
+          "term": "recovery",
+          "count": 1
+        },
+        {
+          "term": "statement",
+          "count": 1
+        }
+      ]
+    },
+    "1984": {
+      "count": 6,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 5
+        },
+        {
+          "term": "declaration",
+          "count": 4
+        },
+        {
+          "term": "london",
+          "count": 2
+        },
+        {
+          "term": "economic",
+          "count": 2
+        },
+        {
+          "term": "statement",
+          "count": 1
+        },
+        {
+          "term": "chair",
+          "count": 1
+        },
+        {
+          "term": "iraq",
+          "count": 1
+        },
+        {
+          "term": "iran",
+          "count": 1
+        },
+        {
+          "term": "conflict",
+          "count": 1
+        },
+        {
+          "term": "press",
+          "count": 1
+        },
+        {
+          "term": "conference",
+          "count": 1
+        },
+        {
+          "term": "given",
+          "count": 1
+        },
+        {
+          "term": "prime",
+          "count": 1
+        },
+        {
+          "term": "minister",
+          "count": 1
+        },
+        {
+          "term": "mrs",
+          "count": 1
+        }
+      ]
+    },
+    "1985": {
+      "count": 4,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 4
+        },
+        {
+          "term": "bonn",
+          "count": 3
+        },
+        {
+          "term": "declaration",
+          "count": 2
+        },
+        {
+          "term": "and",
+          "count": 2
+        },
+        {
+          "term": "germany",
+          "count": 2
+        },
+        {
+          "term": "economic",
+          "count": 1
+        },
+        {
+          "term": "towards",
+          "count": 1
+        },
+        {
+          "term": "sustained",
+          "count": 1
+        },
+        {
+          "term": "growth",
+          "count": 1
+        },
+        {
+          "term": "higher",
+          "count": 1
+        },
+        {
+          "term": "employment",
+          "count": 1
+        },
+        {
+          "term": "chancellor",
+          "count": 1
+        },
+        {
+          "term": "helmut",
+          "count": 1
+        },
+        {
+          "term": "kohl",
+          "count": 1
+        },
+        {
+          "term": "concluding",
+          "count": 1
+        }
+      ]
+    },
+    "1986": {
+      "count": 5,
+      "topTerms": [
+        {
+          "term": "tokyo",
+          "count": 6
+        },
+        {
+          "term": "japan",
+          "count": 4
+        },
+        {
+          "term": "statement",
+          "count": 3
+        },
+        {
+          "term": "the",
+          "count": 3
+        },
+        {
+          "term": "declaration",
+          "count": 2
+        },
+        {
+          "term": "group",
+          "count": 1
+        },
+        {
+          "term": "seven",
+          "count": 1
+        },
+        {
+          "term": "finance",
+          "count": 1
+        },
+        {
+          "term": "ministers",
+          "count": 1
+        },
+        {
+          "term": "economic",
+          "count": 1
+        },
+        {
+          "term": "looking",
+          "count": 1
+        },
+        {
+          "term": "forward",
+          "count": 1
+        },
+        {
+          "term": "better",
+          "count": 1
+        },
+        {
+          "term": "future",
+          "count": 1
+        },
+        {
+          "term": "implications",
+          "count": 1
+        }
+      ]
+    },
+    "1987": {
+      "count": 13,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 10
+        },
+        {
+          "term": "and",
+          "count": 6
+        },
+        {
+          "term": "the",
+          "count": 5
+        },
+        {
+          "term": "finance",
+          "count": 4
+        },
+        {
+          "term": "ministers",
+          "count": 4
+        },
+        {
+          "term": "central",
+          "count": 4
+        },
+        {
+          "term": "bank",
+          "count": 4
+        },
+        {
+          "term": "governors",
+          "count": 4
+        },
+        {
+          "term": "chairman",
+          "count": 3
+        },
+        {
+          "term": "annex",
+          "count": 2
+        },
+        {
+          "term": "group",
+          "count": 2
+        },
+        {
+          "term": "seven",
+          "count": 2
+        },
+        {
+          "term": "terrorism",
+          "count": 2
+        },
+        {
+          "term": "december",
+          "count": 1
+        },
+        {
+          "term": "meeting",
+          "count": 1
+        }
+      ]
+    },
+    "1988": {
+      "count": 6,
+      "topTerms": [
+        {
+          "term": "toronto",
+          "count": 4
+        },
+        {
+          "term": "declaration",
+          "count": 3
+        },
+        {
+          "term": "statement",
+          "count": 2
+        },
+        {
+          "term": "finance",
+          "count": 2
+        },
+        {
+          "term": "ministers",
+          "count": 2
+        },
+        {
+          "term": "and",
+          "count": 2
+        },
+        {
+          "term": "central",
+          "count": 2
+        },
+        {
+          "term": "bank",
+          "count": 2
+        },
+        {
+          "term": "governors",
+          "count": 2
+        },
+        {
+          "term": "summit",
+          "count": 2
+        },
+        {
+          "term": "economic",
+          "count": 2
+        },
+        {
+          "term": "canada",
+          "count": 2
+        },
+        {
+          "term": "political",
+          "count": 2
+        },
+        {
+          "term": "annex",
+          "count": 1
+        },
+        {
+          "term": "structural",
+          "count": 1
+        }
+      ]
+    },
+    "1989": {
+      "count": 16,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 8
+        },
+        {
+          "term": "the",
+          "count": 7
+        },
+        {
+          "term": "presidency",
+          "count": 6
+        },
+        {
+          "term": "declaration",
+          "count": 5
+        },
+        {
+          "term": "and",
+          "count": 3
+        },
+        {
+          "term": "central",
+          "count": 3
+        },
+        {
+          "term": "group",
+          "count": 2
+        },
+        {
+          "term": "seven",
+          "count": 2
+        },
+        {
+          "term": "finance",
+          "count": 2
+        },
+        {
+          "term": "ministers",
+          "count": 2
+        },
+        {
+          "term": "bank",
+          "count": 2
+        },
+        {
+          "term": "governors",
+          "count": 2
+        },
+        {
+          "term": "press",
+          "count": 2
+        },
+        {
+          "term": "conference",
+          "count": 1
+        },
+        {
+          "term": "fran",
+          "count": 1
+        }
+      ]
+    },
+    "1990": {
+      "count": 9,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 5
+        },
+        {
+          "term": "the",
+          "count": 4
+        },
+        {
+          "term": "finance",
+          "count": 3
+        },
+        {
+          "term": "ministers",
+          "count": 3
+        },
+        {
+          "term": "and",
+          "count": 3
+        },
+        {
+          "term": "central",
+          "count": 3
+        },
+        {
+          "term": "bank",
+          "count": 3
+        },
+        {
+          "term": "governors",
+          "count": 2
+        },
+        {
+          "term": "declaration",
+          "count": 2
+        },
+        {
+          "term": "political",
+          "count": 2
+        },
+        {
+          "term": "news",
+          "count": 1
+        },
+        {
+          "term": "conference",
+          "count": 1
+        },
+        {
+          "term": "president",
+          "count": 1
+        },
+        {
+          "term": "george",
+          "count": 1
+        },
+        {
+          "term": "bush",
+          "count": 1
+        }
+      ]
+    },
+    "1991": {
+      "count": 10,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 8
+        },
+        {
+          "term": "press",
+          "count": 4
+        },
+        {
+          "term": "conference",
+          "count": 4
+        },
+        {
+          "term": "given",
+          "count": 4
+        },
+        {
+          "term": "and",
+          "count": 4
+        },
+        {
+          "term": "economic",
+          "count": 3
+        },
+        {
+          "term": "president",
+          "count": 3
+        },
+        {
+          "term": "declaration",
+          "count": 3
+        },
+        {
+          "term": "communiqu",
+          "count": 2
+        },
+        {
+          "term": "prime",
+          "count": 2
+        },
+        {
+          "term": "minister",
+          "count": 2
+        },
+        {
+          "term": "john",
+          "count": 2
+        },
+        {
+          "term": "major",
+          "count": 2
+        },
+        {
+          "term": "summit",
+          "count": 2
+        },
+        {
+          "term": "london",
+          "count": 2
+        }
+      ]
+    },
+    "1992": {
+      "count": 10,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 9
+        },
+        {
+          "term": "statement",
+          "count": 6
+        },
+        {
+          "term": "group",
+          "count": 4
+        },
+        {
+          "term": "seven",
+          "count": 4
+        },
+        {
+          "term": "and",
+          "count": 3
+        },
+        {
+          "term": "declaration",
+          "count": 3
+        },
+        {
+          "term": "press",
+          "count": 2
+        },
+        {
+          "term": "finance",
+          "count": 1
+        },
+        {
+          "term": "ministers",
+          "count": 1
+        },
+        {
+          "term": "central",
+          "count": 1
+        },
+        {
+          "term": "bank",
+          "count": 1
+        },
+        {
+          "term": "governors",
+          "count": 1
+        },
+        {
+          "term": "given",
+          "count": 1
+        },
+        {
+          "term": "federal",
+          "count": 1
+        },
+        {
+          "term": "chancellor",
+          "count": 1
+        }
+      ]
+    },
+    "1993": {
+      "count": 6,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 4
+        },
+        {
+          "term": "the",
+          "count": 4
+        },
+        {
+          "term": "economic",
+          "count": 3
+        },
+        {
+          "term": "summit",
+          "count": 3
+        },
+        {
+          "term": "1993",
+          "count": 2
+        },
+        {
+          "term": "press",
+          "count": 2
+        },
+        {
+          "term": "conference",
+          "count": 2
+        },
+        {
+          "term": "prime",
+          "count": 2
+        },
+        {
+          "term": "minister",
+          "count": 2
+        },
+        {
+          "term": "kiichi",
+          "count": 2
+        },
+        {
+          "term": "miyazawa",
+          "count": 2
+        },
+        {
+          "term": "declaration",
+          "count": 2
+        },
+        {
+          "term": "growth",
+          "count": 2
+        },
+        {
+          "term": "president",
+          "count": 1
+        },
+        {
+          "term": "boris",
+          "count": 1
+        }
+      ]
+    },
+    "1994": {
+      "count": 4,
+      "topTerms": [
+        {
+          "term": "chairman",
+          "count": 2
+        },
+        {
+          "term": "statement",
+          "count": 2
+        },
+        {
+          "term": "summary",
+          "count": 2
+        },
+        {
+          "term": "the",
+          "count": 2
+        },
+        {
+          "term": "naples",
+          "count": 1
+        },
+        {
+          "term": "summit",
+          "count": 1
+        },
+        {
+          "term": "communiqu",
+          "count": 1
+        },
+        {
+          "term": "treasury",
+          "count": 1
+        },
+        {
+          "term": "secretary",
+          "count": 1
+        },
+        {
+          "term": "lloyd",
+          "count": 1
+        },
+        {
+          "term": "bentsen",
+          "count": 1
+        },
+        {
+          "term": "behalf",
+          "count": 1
+        },
+        {
+          "term": "jobs",
+          "count": 1
+        },
+        {
+          "term": "conference",
+          "count": 1
+        },
+        {
+          "term": "informal",
+          "count": 1
+        }
+      ]
+    },
+    "1995": {
+      "count": 15,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 6
+        },
+        {
+          "term": "the",
+          "count": 6
+        },
+        {
+          "term": "ministers",
+          "count": 5
+        },
+        {
+          "term": "background",
+          "count": 5
+        },
+        {
+          "term": "material",
+          "count": 4
+        },
+        {
+          "term": "chairman",
+          "count": 3
+        },
+        {
+          "term": "meeting",
+          "count": 3
+        },
+        {
+          "term": "and",
+          "count": 3
+        },
+        {
+          "term": "quadrilateral",
+          "count": 2
+        },
+        {
+          "term": "trade",
+          "count": 2
+        },
+        {
+          "term": "finance",
+          "count": 2
+        },
+        {
+          "term": "central",
+          "count": 2
+        },
+        {
+          "term": "bank",
+          "count": 2
+        },
+        {
+          "term": "governors",
+          "count": 2
+        },
+        {
+          "term": "greening",
+          "count": 2
+        }
+      ]
+    },
+    "1996": {
+      "count": 22,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 9
+        },
+        {
+          "term": "and",
+          "count": 8
+        },
+        {
+          "term": "ministers",
+          "count": 4
+        },
+        {
+          "term": "conference",
+          "count": 4
+        },
+        {
+          "term": "for",
+          "count": 4
+        },
+        {
+          "term": "nuclear",
+          "count": 4
+        },
+        {
+          "term": "summary",
+          "count": 3
+        },
+        {
+          "term": "meeting",
+          "count": 3
+        },
+        {
+          "term": "ministerial",
+          "count": 3
+        },
+        {
+          "term": "chairman",
+          "count": 3
+        },
+        {
+          "term": "statement",
+          "count": 3
+        },
+        {
+          "term": "declaration",
+          "count": 3
+        },
+        {
+          "term": "background",
+          "count": 3
+        },
+        {
+          "term": "document",
+          "count": 3
+        },
+        {
+          "term": "material",
+          "count": 3
+        }
+      ]
+    },
+    "1997": {
+      "count": 21,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 13
+        },
+        {
+          "term": "statement",
+          "count": 8
+        },
+        {
+          "term": "and",
+          "count": 7
+        },
+        {
+          "term": "ministers",
+          "count": 6
+        },
+        {
+          "term": "eight",
+          "count": 6
+        },
+        {
+          "term": "conference",
+          "count": 4
+        },
+        {
+          "term": "summit",
+          "count": 4
+        },
+        {
+          "term": "final",
+          "count": 3
+        },
+        {
+          "term": "annex",
+          "count": 3
+        },
+        {
+          "term": "kobe",
+          "count": 3
+        },
+        {
+          "term": "jobs",
+          "count": 3
+        },
+        {
+          "term": "finance",
+          "count": 3
+        },
+        {
+          "term": "central",
+          "count": 3
+        },
+        {
+          "term": "bank",
+          "count": 3
+        },
+        {
+          "term": "governors",
+          "count": 3
+        }
+      ]
+    },
+    "1998": {
+      "count": 31,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 12
+        },
+        {
+          "term": "ministers",
+          "count": 10
+        },
+        {
+          "term": "statement",
+          "count": 9
+        },
+        {
+          "term": "and",
+          "count": 9
+        },
+        {
+          "term": "action",
+          "count": 8
+        },
+        {
+          "term": "finance",
+          "count": 7
+        },
+        {
+          "term": "employment",
+          "count": 7
+        },
+        {
+          "term": "plan",
+          "count": 7
+        },
+        {
+          "term": "central",
+          "count": 5
+        },
+        {
+          "term": "bank",
+          "count": 5
+        },
+        {
+          "term": "governors",
+          "count": 5
+        },
+        {
+          "term": "foreign",
+          "count": 4
+        },
+        {
+          "term": "communiqu",
+          "count": 4
+        },
+        {
+          "term": "conference",
+          "count": 4
+        },
+        {
+          "term": "conclusions",
+          "count": 4
+        }
+      ]
+    },
+    "1999": {
+      "count": 35,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 20
+        },
+        {
+          "term": "ministers",
+          "count": 14
+        },
+        {
+          "term": "and",
+          "count": 12
+        },
+        {
+          "term": "meeting",
+          "count": 10
+        },
+        {
+          "term": "finance",
+          "count": 8
+        },
+        {
+          "term": "statement",
+          "count": 8
+        },
+        {
+          "term": "annex",
+          "count": 6
+        },
+        {
+          "term": "foreign",
+          "count": 6
+        },
+        {
+          "term": "backgrounder",
+          "count": 5
+        },
+        {
+          "term": "communiqu",
+          "count": 5
+        },
+        {
+          "term": "central",
+          "count": 4
+        },
+        {
+          "term": "bank",
+          "count": 4
+        },
+        {
+          "term": "international",
+          "count": 3
+        },
+        {
+          "term": "standards",
+          "count": 3
+        },
+        {
+          "term": "conclusions",
+          "count": 3
+        }
+      ]
+    },
+    "2000": {
+      "count": 24,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 8
+        },
+        {
+          "term": "the",
+          "count": 8
+        },
+        {
+          "term": "ministers",
+          "count": 7
+        },
+        {
+          "term": "statement",
+          "count": 6
+        },
+        {
+          "term": "report",
+          "count": 6
+        },
+        {
+          "term": "communiqu",
+          "count": 4
+        },
+        {
+          "term": "annex",
+          "count": 4
+        },
+        {
+          "term": "finance",
+          "count": 4
+        },
+        {
+          "term": "meeting",
+          "count": 4
+        },
+        {
+          "term": "financial",
+          "count": 3
+        },
+        {
+          "term": "central",
+          "count": 3
+        },
+        {
+          "term": "bank",
+          "count": 3
+        },
+        {
+          "term": "governors",
+          "count": 3
+        },
+        {
+          "term": "chair",
+          "count": 2
+        },
+        {
+          "term": "conclusions",
+          "count": 2
+        }
+      ]
+    },
+    "2001": {
+      "count": 34,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 19
+        },
+        {
+          "term": "ministers",
+          "count": 18
+        },
+        {
+          "term": "statement",
+          "count": 17
+        },
+        {
+          "term": "finance",
+          "count": 11
+        },
+        {
+          "term": "and",
+          "count": 11
+        },
+        {
+          "term": "central",
+          "count": 7
+        },
+        {
+          "term": "bank",
+          "count": 7
+        },
+        {
+          "term": "governors",
+          "count": 7
+        },
+        {
+          "term": "communiqu",
+          "count": 6
+        },
+        {
+          "term": "foreign",
+          "count": 5
+        },
+        {
+          "term": "conclusions",
+          "count": 4
+        },
+        {
+          "term": "g20",
+          "count": 3
+        },
+        {
+          "term": "plan",
+          "count": 3
+        },
+        {
+          "term": "genoa",
+          "count": 3
+        },
+        {
+          "term": "meeting",
+          "count": 3
+        }
+      ]
+    },
+    "2002": {
+      "count": 28,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 13
+        },
+        {
+          "term": "ministers",
+          "count": 13
+        },
+        {
+          "term": "and",
+          "count": 10
+        },
+        {
+          "term": "the",
+          "count": 9
+        },
+        {
+          "term": "finance",
+          "count": 6
+        },
+        {
+          "term": "chair",
+          "count": 5
+        },
+        {
+          "term": "central",
+          "count": 4
+        },
+        {
+          "term": "bank",
+          "count": 4
+        },
+        {
+          "term": "foreign",
+          "count": 4
+        },
+        {
+          "term": "meeting",
+          "count": 3
+        },
+        {
+          "term": "report",
+          "count": 3
+        },
+        {
+          "term": "terrorism",
+          "count": 3
+        },
+        {
+          "term": "development",
+          "count": 3
+        },
+        {
+          "term": "summary",
+          "count": 3
+        },
+        {
+          "term": "governors",
+          "count": 3
+        }
+      ]
+    },
+    "2003": {
+      "count": 34,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 13
+        },
+        {
+          "term": "action",
+          "count": 13
+        },
+        {
+          "term": "ministers",
+          "count": 11
+        },
+        {
+          "term": "plan",
+          "count": 10
+        },
+        {
+          "term": "statement",
+          "count": 7
+        },
+        {
+          "term": "finance",
+          "count": 6
+        },
+        {
+          "term": "central",
+          "count": 4
+        },
+        {
+          "term": "bank",
+          "count": 4
+        },
+        {
+          "term": "governors",
+          "count": 4
+        },
+        {
+          "term": "for",
+          "count": 4
+        },
+        {
+          "term": "summary",
+          "count": 4
+        },
+        {
+          "term": "weapons",
+          "count": 4
+        },
+        {
+          "term": "mass",
+          "count": 4
+        },
+        {
+          "term": "destruction",
+          "count": 4
+        },
+        {
+          "term": "conference",
+          "count": 3
+        }
+      ]
+    },
+    "2004": {
+      "count": 83,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 39
+        },
+        {
+          "term": "the",
+          "count": 26
+        },
+        {
+          "term": "statement",
+          "count": 19
+        },
+        {
+          "term": "briefing",
+          "count": 16
+        },
+        {
+          "term": "for",
+          "count": 14
+        },
+        {
+          "term": "president",
+          "count": 13
+        },
+        {
+          "term": "meeting",
+          "count": 12
+        },
+        {
+          "term": "press",
+          "count": 11
+        },
+        {
+          "term": "ministers",
+          "count": 11
+        },
+        {
+          "term": "administration",
+          "count": 11
+        },
+        {
+          "term": "george",
+          "count": 11
+        },
+        {
+          "term": "bush",
+          "count": 11
+        },
+        {
+          "term": "finance",
+          "count": 10
+        },
+        {
+          "term": "senior",
+          "count": 10
+        },
+        {
+          "term": "fact",
+          "count": 10
+        }
+      ]
+    },
+    "2005": {
+      "count": 65,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 21
+        },
+        {
+          "term": "the",
+          "count": 19
+        },
+        {
+          "term": "fact",
+          "count": 19
+        },
+        {
+          "term": "sheet",
+          "count": 19
+        },
+        {
+          "term": "statement",
+          "count": 18
+        },
+        {
+          "term": "ministers",
+          "count": 16
+        },
+        {
+          "term": "finance",
+          "count": 12
+        },
+        {
+          "term": "presidency",
+          "count": 10
+        },
+        {
+          "term": "development",
+          "count": 6
+        },
+        {
+          "term": "africa",
+          "count": 6
+        },
+        {
+          "term": "bank",
+          "count": 5
+        },
+        {
+          "term": "progress",
+          "count": 5
+        },
+        {
+          "term": "communiqu",
+          "count": 4
+        },
+        {
+          "term": "meeting",
+          "count": 4
+        },
+        {
+          "term": "energy",
+          "count": 4
+        }
+      ]
+    },
+    "2006": {
+      "count": 42,
+      "topTerms": [
+        {
+          "term": "statement",
+          "count": 14
+        },
+        {
+          "term": "the",
+          "count": 13
+        },
+        {
+          "term": "and",
+          "count": 13
+        },
+        {
+          "term": "ministers",
+          "count": 8
+        },
+        {
+          "term": "putin",
+          "count": 7
+        },
+        {
+          "term": "meeting",
+          "count": 6
+        },
+        {
+          "term": "global",
+          "count": 5
+        },
+        {
+          "term": "energy",
+          "count": 5
+        },
+        {
+          "term": "vladimir",
+          "count": 5
+        },
+        {
+          "term": "terrorism",
+          "count": 4
+        },
+        {
+          "term": "finance",
+          "count": 4
+        },
+        {
+          "term": "annex",
+          "count": 4
+        },
+        {
+          "term": "press",
+          "count": 4
+        },
+        {
+          "term": "joint",
+          "count": 4
+        },
+        {
+          "term": "for",
+          "count": 3
+        }
+      ]
+    },
+    "2007": {
+      "count": 31,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 10
+        },
+        {
+          "term": "statement",
+          "count": 10
+        },
+        {
+          "term": "the",
+          "count": 8
+        },
+        {
+          "term": "ministers",
+          "count": 7
+        },
+        {
+          "term": "africa",
+          "count": 7
+        },
+        {
+          "term": "finance",
+          "count": 5
+        },
+        {
+          "term": "summit",
+          "count": 5
+        },
+        {
+          "term": "for",
+          "count": 4
+        },
+        {
+          "term": "responsibility",
+          "count": 4
+        },
+        {
+          "term": "declaration",
+          "count": 4
+        },
+        {
+          "term": "central",
+          "count": 3
+        },
+        {
+          "term": "bank",
+          "count": 3
+        },
+        {
+          "term": "governors",
+          "count": 3
+        },
+        {
+          "term": "report",
+          "count": 3
+        },
+        {
+          "term": "action",
+          "count": 3
+        }
+      ]
+    },
+    "2008": {
+      "count": 62,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 25
+        },
+        {
+          "term": "statement",
+          "count": 21
+        },
+        {
+          "term": "and",
+          "count": 18
+        },
+        {
+          "term": "ministers",
+          "count": 18
+        },
+        {
+          "term": "press",
+          "count": 11
+        },
+        {
+          "term": "foreign",
+          "count": 9
+        },
+        {
+          "term": "report",
+          "count": 9
+        },
+        {
+          "term": "leaders",
+          "count": 8
+        },
+        {
+          "term": "finance",
+          "count": 8
+        },
+        {
+          "term": "meeting",
+          "count": 8
+        },
+        {
+          "term": "energy",
+          "count": 8
+        },
+        {
+          "term": "declaration",
+          "count": 7
+        },
+        {
+          "term": "global",
+          "count": 7
+        },
+        {
+          "term": "action",
+          "count": 7
+        },
+        {
+          "term": "world",
+          "count": 6
+        }
+      ]
+    },
+    "2009": {
+      "count": 45,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 28
+        },
+        {
+          "term": "statement",
+          "count": 25
+        },
+        {
+          "term": "and",
+          "count": 17
+        },
+        {
+          "term": "ministers",
+          "count": 12
+        },
+        {
+          "term": "leaders",
+          "count": 9
+        },
+        {
+          "term": "annex",
+          "count": 9
+        },
+        {
+          "term": "declaration",
+          "count": 7
+        },
+        {
+          "term": "chair",
+          "count": 7
+        },
+        {
+          "term": "joint",
+          "count": 7
+        },
+        {
+          "term": "finance",
+          "count": 6
+        },
+        {
+          "term": "financial",
+          "count": 5
+        },
+        {
+          "term": "aquila",
+          "count": 5
+        },
+        {
+          "term": "communiqu",
+          "count": 4
+        },
+        {
+          "term": "report",
+          "count": 4
+        },
+        {
+          "term": "g20",
+          "count": 4
+        }
+      ]
+    },
+    "2010": {
+      "count": 40,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 17
+        },
+        {
+          "term": "summit",
+          "count": 12
+        },
+        {
+          "term": "ministers",
+          "count": 12
+        },
+        {
+          "term": "g20",
+          "count": 11
+        },
+        {
+          "term": "annex",
+          "count": 9
+        },
+        {
+          "term": "and",
+          "count": 9
+        },
+        {
+          "term": "statement",
+          "count": 9
+        },
+        {
+          "term": "declaration",
+          "count": 8
+        },
+        {
+          "term": "seoul",
+          "count": 7
+        },
+        {
+          "term": "document",
+          "count": 6
+        },
+        {
+          "term": "foreign",
+          "count": 6
+        },
+        {
+          "term": "communiqu",
+          "count": 5
+        },
+        {
+          "term": "muskoka",
+          "count": 5
+        },
+        {
+          "term": "development",
+          "count": 4
+        },
+        {
+          "term": "leaders",
+          "count": 4
+        }
+      ]
+    },
+    "2011": {
+      "count": 56,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 31
+        },
+        {
+          "term": "and",
+          "count": 25
+        },
+        {
+          "term": "declaration",
+          "count": 18
+        },
+        {
+          "term": "for",
+          "count": 16
+        },
+        {
+          "term": "ministers",
+          "count": 15
+        },
+        {
+          "term": "statement",
+          "count": 11
+        },
+        {
+          "term": "g20",
+          "count": 10
+        },
+        {
+          "term": "annex",
+          "count": 10
+        },
+        {
+          "term": "communiqu",
+          "count": 8
+        },
+        {
+          "term": "action",
+          "count": 8
+        },
+        {
+          "term": "plan",
+          "count": 7
+        },
+        {
+          "term": "foreign",
+          "count": 7
+        },
+        {
+          "term": "partnership",
+          "count": 6
+        },
+        {
+          "term": "report",
+          "count": 6
+        },
+        {
+          "term": "sarkozy",
+          "count": 6
+        }
+      ]
+    },
+    "2012": {
+      "count": 37,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 20
+        },
+        {
+          "term": "and",
+          "count": 12
+        },
+        {
+          "term": "statement",
+          "count": 10
+        },
+        {
+          "term": "ministers",
+          "count": 9
+        },
+        {
+          "term": "g20",
+          "count": 7
+        },
+        {
+          "term": "finance",
+          "count": 5
+        },
+        {
+          "term": "action",
+          "count": 5
+        },
+        {
+          "term": "meeting",
+          "count": 5
+        },
+        {
+          "term": "partnership",
+          "count": 5
+        },
+        {
+          "term": "communiqu",
+          "count": 4
+        },
+        {
+          "term": "declaration",
+          "count": 4
+        },
+        {
+          "term": "deauville",
+          "count": 4
+        },
+        {
+          "term": "with",
+          "count": 4
+        },
+        {
+          "term": "arab",
+          "count": 4
+        },
+        {
+          "term": "countries",
+          "count": 4
+        }
+      ]
+    },
+    "2013": {
+      "count": 42,
+      "topTerms": [
+        {
+          "term": "g20",
+          "count": 14
+        },
+        {
+          "term": "petersburg",
+          "count": 12
+        },
+        {
+          "term": "communiqu",
+          "count": 9
+        },
+        {
+          "term": "the",
+          "count": 9
+        },
+        {
+          "term": "annex",
+          "count": 7
+        },
+        {
+          "term": "ministers",
+          "count": 6
+        },
+        {
+          "term": "action",
+          "count": 5
+        },
+        {
+          "term": "plan",
+          "count": 5
+        },
+        {
+          "term": "statement",
+          "count": 5
+        },
+        {
+          "term": "leaders",
+          "count": 5
+        },
+        {
+          "term": "declaration",
+          "count": 5
+        },
+        {
+          "term": "for",
+          "count": 5
+        },
+        {
+          "term": "report",
+          "count": 4
+        },
+        {
+          "term": "and",
+          "count": 4
+        },
+        {
+          "term": "lough",
+          "count": 4
+        }
+      ]
+    },
+    "2014": {
+      "count": 61,
+      "topTerms": [
+        {
+          "term": "g20",
+          "count": 21
+        },
+        {
+          "term": "the",
+          "count": 19
+        },
+        {
+          "term": "and",
+          "count": 14
+        },
+        {
+          "term": "statement",
+          "count": 13
+        },
+        {
+          "term": "ministers",
+          "count": 10
+        },
+        {
+          "term": "communiqu",
+          "count": 9
+        },
+        {
+          "term": "leaders",
+          "count": 8
+        },
+        {
+          "term": "2014",
+          "count": 7
+        },
+        {
+          "term": "action",
+          "count": 6
+        },
+        {
+          "term": "finance",
+          "count": 6
+        },
+        {
+          "term": "plan",
+          "count": 5
+        },
+        {
+          "term": "remarks",
+          "count": 5
+        },
+        {
+          "term": "meeting",
+          "count": 5
+        },
+        {
+          "term": "report",
+          "count": 5
+        },
+        {
+          "term": "declaration",
+          "count": 5
+        }
+      ]
+    },
+    "2015": {
+      "count": 66,
+      "topTerms": [
+        {
+          "term": "g20",
+          "count": 29
+        },
+        {
+          "term": "communiqu",
+          "count": 13
+        },
+        {
+          "term": "the",
+          "count": 12
+        },
+        {
+          "term": "and",
+          "count": 12
+        },
+        {
+          "term": "ministers",
+          "count": 12
+        },
+        {
+          "term": "declaration",
+          "count": 10
+        },
+        {
+          "term": "for",
+          "count": 8
+        },
+        {
+          "term": "report",
+          "count": 8
+        },
+        {
+          "term": "annex",
+          "count": 7
+        },
+        {
+          "term": "principles",
+          "count": 7
+        },
+        {
+          "term": "meeting",
+          "count": 7
+        },
+        {
+          "term": "statement",
+          "count": 6
+        },
+        {
+          "term": "action",
+          "count": 6
+        },
+        {
+          "term": "2015",
+          "count": 5
+        },
+        {
+          "term": "leaders",
+          "count": 5
+        }
+      ]
+    },
+    "2016": {
+      "count": 86,
+      "topTerms": [
+        {
+          "term": "g20",
+          "count": 36
+        },
+        {
+          "term": "and",
+          "count": 27
+        },
+        {
+          "term": "for",
+          "count": 18
+        },
+        {
+          "term": "the",
+          "count": 14
+        },
+        {
+          "term": "communiqu",
+          "count": 14
+        },
+        {
+          "term": "action",
+          "count": 13
+        },
+        {
+          "term": "plan",
+          "count": 11
+        },
+        {
+          "term": "ministers",
+          "count": 11
+        },
+        {
+          "term": "report",
+          "count": 10
+        },
+        {
+          "term": "declaration",
+          "count": 10
+        },
+        {
+          "term": "principles",
+          "count": 8
+        },
+        {
+          "term": "meeting",
+          "count": 8
+        },
+        {
+          "term": "development",
+          "count": 7
+        },
+        {
+          "term": "annex",
+          "count": 7
+        },
+        {
+          "term": "statement",
+          "count": 7
+        }
+      ]
+    },
+    "2017": {
+      "count": 90,
+      "topTerms": [
+        {
+          "term": "g20",
+          "count": 32
+        },
+        {
+          "term": "and",
+          "count": 29
+        },
+        {
+          "term": "the",
+          "count": 24
+        },
+        {
+          "term": "for",
+          "count": 22
+        },
+        {
+          "term": "ministers",
+          "count": 17
+        },
+        {
+          "term": "annex",
+          "count": 15
+        },
+        {
+          "term": "report",
+          "count": 14
+        },
+        {
+          "term": "declaration",
+          "count": 12
+        },
+        {
+          "term": "action",
+          "count": 12
+        },
+        {
+          "term": "communiqu",
+          "count": 10
+        },
+        {
+          "term": "plan",
+          "count": 9
+        },
+        {
+          "term": "finance",
+          "count": 9
+        },
+        {
+          "term": "financial",
+          "count": 9
+        },
+        {
+          "term": "meeting",
+          "count": 8
+        },
+        {
+          "term": "2017",
+          "count": 7
+        }
+      ]
+    },
+    "2018": {
+      "count": 80,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 30
+        },
+        {
+          "term": "ministers",
+          "count": 28
+        },
+        {
+          "term": "meeting",
+          "count": 21
+        },
+        {
+          "term": "the",
+          "count": 20
+        },
+        {
+          "term": "g20",
+          "count": 19
+        },
+        {
+          "term": "for",
+          "count": 15
+        },
+        {
+          "term": "declaration",
+          "count": 15
+        },
+        {
+          "term": "statement",
+          "count": 15
+        },
+        {
+          "term": "annex",
+          "count": 13
+        },
+        {
+          "term": "chair",
+          "count": 12
+        },
+        {
+          "term": "ministerial",
+          "count": 12
+        },
+        {
+          "term": "development",
+          "count": 10
+        },
+        {
+          "term": "summary",
+          "count": 10
+        },
+        {
+          "term": "joint",
+          "count": 10
+        },
+        {
+          "term": "charlevoix",
+          "count": 9
+        }
+      ]
+    },
+    "2019": {
+      "count": 85,
+      "topTerms": [
+        {
+          "term": "for",
+          "count": 30
+        },
+        {
+          "term": "and",
+          "count": 30
+        },
+        {
+          "term": "the",
+          "count": 28
+        },
+        {
+          "term": "g20",
+          "count": 24
+        },
+        {
+          "term": "declaration",
+          "count": 23
+        },
+        {
+          "term": "annex",
+          "count": 13
+        },
+        {
+          "term": "sustainable",
+          "count": 10
+        },
+        {
+          "term": "development",
+          "count": 9
+        },
+        {
+          "term": "ministers",
+          "count": 9
+        },
+        {
+          "term": "biarritz",
+          "count": 9
+        },
+        {
+          "term": "partnership",
+          "count": 9
+        },
+        {
+          "term": "press",
+          "count": 8
+        },
+        {
+          "term": "communiqu",
+          "count": 8
+        },
+        {
+          "term": "digital",
+          "count": 8
+        },
+        {
+          "term": "africa",
+          "count": 8
+        }
+      ]
+    },
+    "2020": {
+      "count": 84,
+      "topTerms": [
+        {
+          "term": "g20",
+          "count": 49
+        },
+        {
+          "term": "and",
+          "count": 32
+        },
+        {
+          "term": "ministers",
+          "count": 32
+        },
+        {
+          "term": "statement",
+          "count": 25
+        },
+        {
+          "term": "the",
+          "count": 24
+        },
+        {
+          "term": "communiqu",
+          "count": 21
+        },
+        {
+          "term": "meeting",
+          "count": 19
+        },
+        {
+          "term": "ministerial",
+          "count": 19
+        },
+        {
+          "term": "annex",
+          "count": 17
+        },
+        {
+          "term": "finance",
+          "count": 15
+        },
+        {
+          "term": "covid",
+          "count": 11
+        },
+        {
+          "term": "for",
+          "count": 11
+        },
+        {
+          "term": "trade",
+          "count": 10
+        },
+        {
+          "term": "investment",
+          "count": 10
+        },
+        {
+          "term": "press",
+          "count": 9
+        }
+      ]
+    },
+    "2021": {
+      "count": 177,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 66
+        },
+        {
+          "term": "g20",
+          "count": 61
+        },
+        {
+          "term": "the",
+          "count": 47
+        },
+        {
+          "term": "statement",
+          "count": 42
+        },
+        {
+          "term": "ministers",
+          "count": 38
+        },
+        {
+          "term": "for",
+          "count": 24
+        },
+        {
+          "term": "report",
+          "count": 23
+        },
+        {
+          "term": "annex",
+          "count": 23
+        },
+        {
+          "term": "meeting",
+          "count": 17
+        },
+        {
+          "term": "declaration",
+          "count": 15
+        },
+        {
+          "term": "digital",
+          "count": 15
+        },
+        {
+          "term": "communiqu",
+          "count": 14
+        },
+        {
+          "term": "foreign",
+          "count": 14
+        },
+        {
+          "term": "leaders",
+          "count": 12
+        },
+        {
+          "term": "finance",
+          "count": 12
+        }
+      ]
+    },
+    "2022": {
+      "count": 172,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 69
+        },
+        {
+          "term": "the",
+          "count": 63
+        },
+        {
+          "term": "ministers",
+          "count": 59
+        },
+        {
+          "term": "g20",
+          "count": 50
+        },
+        {
+          "term": "statement",
+          "count": 49
+        },
+        {
+          "term": "for",
+          "count": 34
+        },
+        {
+          "term": "meeting",
+          "count": 27
+        },
+        {
+          "term": "summary",
+          "count": 25
+        },
+        {
+          "term": "ukraine",
+          "count": 23
+        },
+        {
+          "term": "chair",
+          "count": 22
+        },
+        {
+          "term": "annex",
+          "count": 17
+        },
+        {
+          "term": "finance",
+          "count": 16
+        },
+        {
+          "term": "foreign",
+          "count": 16
+        },
+        {
+          "term": "communiqu",
+          "count": 15
+        },
+        {
+          "term": "leaders",
+          "count": 13
+        }
+      ]
+    },
+    "2023": {
+      "count": 127,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 83
+        },
+        {
+          "term": "g20",
+          "count": 69
+        },
+        {
+          "term": "ministers",
+          "count": 50
+        },
+        {
+          "term": "meeting",
+          "count": 36
+        },
+        {
+          "term": "for",
+          "count": 33
+        },
+        {
+          "term": "annex",
+          "count": 26
+        },
+        {
+          "term": "chair",
+          "count": 21
+        },
+        {
+          "term": "the",
+          "count": 21
+        },
+        {
+          "term": "summary",
+          "count": 20
+        },
+        {
+          "term": "outcome",
+          "count": 18
+        },
+        {
+          "term": "document",
+          "count": 18
+        },
+        {
+          "term": "statement",
+          "count": 17
+        },
+        {
+          "term": "digital",
+          "count": 16
+        },
+        {
+          "term": "finance",
+          "count": 13
+        },
+        {
+          "term": "ministerial",
+          "count": 12
+        }
+      ]
+    },
+    "2024": {
+      "count": 107,
+      "topTerms": [
+        {
+          "term": "ministers",
+          "count": 42
+        },
+        {
+          "term": "and",
+          "count": 36
+        },
+        {
+          "term": "statement",
+          "count": 31
+        },
+        {
+          "term": "g20",
+          "count": 24
+        },
+        {
+          "term": "declaration",
+          "count": 23
+        },
+        {
+          "term": "the",
+          "count": 23
+        },
+        {
+          "term": "meeting",
+          "count": 22
+        },
+        {
+          "term": "ministerial",
+          "count": 19
+        },
+        {
+          "term": "annex",
+          "count": 17
+        },
+        {
+          "term": "ukraine",
+          "count": 14
+        },
+        {
+          "term": "communiqu",
+          "count": 14
+        },
+        {
+          "term": "chair",
+          "count": 13
+        },
+        {
+          "term": "health",
+          "count": 11
+        },
+        {
+          "term": "russia",
+          "count": 11
+        },
+        {
+          "term": "gaza",
+          "count": 11
+        }
+      ]
+    },
+    "2025": {
+      "count": 78,
+      "topTerms": [
+        {
+          "term": "and",
+          "count": 31
+        },
+        {
+          "term": "statement",
+          "count": 28
+        },
+        {
+          "term": "ministers",
+          "count": 27
+        },
+        {
+          "term": "the",
+          "count": 24
+        },
+        {
+          "term": "g20",
+          "count": 20
+        },
+        {
+          "term": "declaration",
+          "count": 12
+        },
+        {
+          "term": "for",
+          "count": 12
+        },
+        {
+          "term": "meeting",
+          "count": 12
+        },
+        {
+          "term": "summary",
+          "count": 11
+        },
+        {
+          "term": "foreign",
+          "count": 11
+        },
+        {
+          "term": "ministerial",
+          "count": 10
+        },
+        {
+          "term": "chairs",
+          "count": 9
+        },
+        {
+          "term": "chair",
+          "count": 8
+        },
+        {
+          "term": "finance",
+          "count": 8
+        },
+        {
+          "term": "leaders",
+          "count": 7
+        }
+      ]
+    },
+    "2026": {
+      "count": 48,
+      "topTerms": [
+        {
+          "term": "ministers",
+          "count": 15
+        },
+        {
+          "term": "the",
+          "count": 14
+        },
+        {
+          "term": "and",
+          "count": 13
+        },
+        {
+          "term": "statement",
+          "count": 10
+        },
+        {
+          "term": "leaders",
+          "count": 10
+        },
+        {
+          "term": "for",
+          "count": 10
+        },
+        {
+          "term": "communiqu",
+          "count": 9
+        },
+        {
+          "term": "finance",
+          "count": 9
+        },
+        {
+          "term": "declaration",
+          "count": 7
+        },
+        {
+          "term": "presidency",
+          "count": 5
+        },
+        {
+          "term": "digital",
+          "count": 5
+        },
+        {
+          "term": "meeting",
+          "count": 4
+        },
+        {
+          "term": "central",
+          "count": 4
+        },
+        {
+          "term": "bank",
+          "count": 4
+        },
+        {
+          "term": "governors",
+          "count": 4
+        }
+      ]
+    }
+  },
+  "orgs": {
+    "G20": {
+      "count": 798,
+      "topTerms": [
+        {
+          "term": "g20",
+          "count": 498
+        },
+        {
+          "term": "and",
+          "count": 297
+        },
+        {
+          "term": "the",
+          "count": 207
+        },
+        {
+          "term": "ministers",
+          "count": 152
+        },
+        {
+          "term": "for",
+          "count": 137
+        },
+        {
+          "term": "meeting",
+          "count": 125
+        },
+        {
+          "term": "annex",
+          "count": 118
+        },
+        {
+          "term": "communiqu",
+          "count": 113
+        },
+        {
+          "term": "declaration",
+          "count": 92
+        },
+        {
+          "term": "report",
+          "count": 80
+        },
+        {
+          "term": "statement",
+          "count": 79
+        },
+        {
+          "term": "ministerial",
+          "count": 74
+        },
+        {
+          "term": "finance",
+          "count": 70
+        },
+        {
+          "term": "action",
+          "count": 66
+        },
+        {
+          "term": "chair",
+          "count": 65
+        },
+        {
+          "term": "summary",
+          "count": 60
+        },
+        {
+          "term": "plan",
+          "count": 57
+        },
+        {
+          "term": "development",
+          "count": 51
+        },
+        {
+          "term": "leaders",
+          "count": 50
+        },
+        {
+          "term": "principles",
+          "count": 47
+        }
+      ]
+    },
+    "G7": {
+      "count": 1330,
+      "topTerms": [
+        {
+          "term": "the",
+          "count": 489
+        },
+        {
+          "term": "and",
+          "count": 455
+        },
+        {
+          "term": "statement",
+          "count": 446
+        },
+        {
+          "term": "ministers",
+          "count": 417
+        },
+        {
+          "term": "for",
+          "count": 169
+        },
+        {
+          "term": "declaration",
+          "count": 163
+        },
+        {
+          "term": "finance",
+          "count": 163
+        },
+        {
+          "term": "meeting",
+          "count": 150
+        },
+        {
+          "term": "foreign",
+          "count": 134
+        },
+        {
+          "term": "communiqu",
+          "count": 105
+        },
+        {
+          "term": "annex",
+          "count": 104
+        },
+        {
+          "term": "central",
+          "count": 100
+        },
+        {
+          "term": "bank",
+          "count": 100
+        },
+        {
+          "term": "governors",
+          "count": 96
+        },
+        {
+          "term": "action",
+          "count": 84
+        },
+        {
+          "term": "leaders",
+          "count": 83
+        },
+        {
+          "term": "report",
+          "count": 81
+        },
+        {
+          "term": "chair",
+          "count": 79
+        },
+        {
+          "term": "joint",
+          "count": 73
+        },
+        {
+          "term": "press",
+          "count": 68
+        }
+      ]
+    }
+  }
+}

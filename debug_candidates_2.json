@@ -1,0 +1,252 @@
+[
+  {
+    "tag": "DIV",
+    "class": "cookie-notice__text",
+    "text": "We use cookies to make it easier for you to use our website and to analyse our traffic. It is however your decision whic"
+  },
+  {
+    "tag": "DIV",
+    "class": "cookie-notice__form",
+    "text": "Mandatory\nAccept mandatory cookies\nTracking (Matomo)\nAccept tracking cookies\nConfirm selectionAccept all"
+  },
+  {
+    "tag": "DIV",
+    "class": "cookie-notice__checks",
+    "text": "Mandatory\nAccept mandatory cookies\nTracking (Matomo)\nAccept tracking cookies"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__checkable-group form__checkable-group--check cookie-notice__check",
+    "text": "Mandatory\nAccept mandatory cookies"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__checkable-group form__checkable-group--check cookie-notice__check",
+    "text": "Tracking (Matomo)\nAccept tracking cookies"
+  },
+  {
+    "tag": "DIV",
+    "class": "cookie-notice__accept-wrapper",
+    "text": "Confirm selectionAccept all"
+  },
+  {
+    "tag": "DIV",
+    "class": "header",
+    "text": "G7\n/\nG20\n:\nDOCUMENTS\nDATABASE\n- LINK TO START PAGE\nDocument collection\n0\nMY COLLECTION\nHome\nDatabase Search\nVisualizatio"
+  },
+  {
+    "tag": "DIV",
+    "class": "header__logo",
+    "text": "G7\n/\nG20\n:\nDOCUMENTS\nDATABASE\n- LINK TO START PAGE"
+  },
+  {
+    "tag": "A",
+    "class": "header__logo-link",
+    "text": "G7\n/\nG20\n:\nDOCUMENTS\nDATABASE\n- LINK TO START PAGE"
+  },
+  {
+    "tag": "DIV",
+    "class": "header__content",
+    "text": "Document collection\n0\nMY COLLECTION\nHome\nDatabase Search\nVisualization\nHow to\nAbout\nAbout G7\nAbout G20\nContact"
+  },
+  {
+    "tag": "A",
+    "class": "header__collection-link",
+    "text": "Document collection\n0\nMY COLLECTION"
+  },
+  {
+    "tag": "LI",
+    "class": "nav-main__item",
+    "text": "About\nAbout G7\nAbout G20"
+  },
+  {
+    "tag": "H1",
+    "class": "aural",
+    "text": "G7/G20 Documents Database"
+  },
+  {
+    "tag": "DIV",
+    "class": "filter-form__key-fields",
+    "text": "Search in database:\nTERM\nFORMAT\nAll\nG20\nG7\nTitle-only search\nExact search"
+  },
+  {
+    "tag": "DIV",
+    "class": "filter-form__row",
+    "text": "FORMAT\nAll\nG20\nG7\nTitle-only search\nExact search"
+  },
+  {
+    "tag": "DIV",
+    "class": "filter-form__column filter-form__column--fixed",
+    "text": "YEAR FROM\n---\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2"
+  },
+  {
+    "tag": "DIV",
+    "class": "filter-form__column filter-form__column--fixed",
+    "text": "YEAR TO\n---\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n200"
+  },
+  {
+    "tag": "DIV",
+    "class": "filter-form__column filter-form__column--grow filter-form__column--top",
+    "text": "PRESIDENCY\nArgentina\nAustralia\nBrazil\nCanada\nChina\nEuropean Union\nFrance\nGermany\nIndia\nIndonesia\nItaly\nJapan\nKorea\nMexic"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group",
+    "text": "Argentina\nAustralia\nBrazil\nCanada\nChina\nEuropean Union\nFrance\nGermany\nIndia\nIndonesia\nItaly\nJapan\nKorea\nMexico\nRussia\nSa"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section",
+    "text": "Leaders' Language\nLeaders' Annex\nMiscellaneous\nMinisters' Language"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Agricultural Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Anti-Corruption Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Culture Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Defence Ministers\nMinisters' Language"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Development Ministers\nMinisters' Language\nMinisters' Annex\nWorking Group Documents\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nWorking Group Documents\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Working Group Documents"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Digital Economy Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Disaster Risk Reduction Ministers\nMinisters' Language\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Education Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Employment Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Energy Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Environment Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Finance Ministers [G7 only]\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Foreign Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Gender Equality and Women's Empowerment Ministers\nMinisters' Language"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__sortable-section",
+    "text": "Health Ministers\nMinisters' Language\nMinisters' Annex\nMiscellaneous"
+  },
+  {
+    "tag": "DIV",
+    "class": "form__scrollable-group-section form__scrollable-group-section--sortable-nested",
+    "text": "Ministers' Language\nMinisters' Annex\nMiscellaneous"
+  }
+]
